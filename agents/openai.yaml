@@ -1,0 +1,4 @@
+interface:
+  display_name: "Consulting Visual"
+  short_description: "Create boardroom-grade consulting covers and infographics."
+  default_prompt: "Create a premium consulting-style visual from my theme, use case, aspect ratio, language, subtitle, context, and banned elements."

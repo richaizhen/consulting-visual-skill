@@ -1,0 +1,11 @@
+.DS_Store
+*.log
+node_modules/
+.env
+.env.*
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Local render scratch
+.preview/
